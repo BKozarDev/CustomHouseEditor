@@ -6,11 +6,8 @@
 !/docs/.nojekyll
 !/docs/index.html
 !/docs/house.svg
-!/docs/*.css
-!/docs/*.mjs
+!/docs/gate.css
+!/docs/gate.mjs
+!/docs/lock.mjs
 !/docs/release.json
 !/docs/editor.bin
-!/scripts/
-!/scripts/pack.mjs
-!/tests/
-!/tests/*.test.mjs

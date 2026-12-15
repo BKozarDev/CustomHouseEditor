@@ -4,7 +4,7 @@ const form = document.querySelector('form')
 const password = document.querySelector('#password')
 const eye = document.querySelector('.eye')
 const message = document.querySelector('#message')
-const submit = document.querySelector('.submit')
+const submit = form.querySelector('.submit')
 const title = submit.querySelector('span')
 const defaultTitle = title.textContent
 
@@ -71,9 +71,17 @@ form.addEventListener('submit', async event => {
   }
 })
 
-if (window.isSecureContext && crypto.subtle && 'DecompressionStream' in window) {
+const official = document.querySelector('#official')
+const intro = document.querySelector('#intro')
+const address = location.origin + location.pathname
+if (window.top !== window || (address !== official.href && address !== official.href + 'index.html')) {
+  form.remove()
+  intro.textContent = 'Для входа откройте редактор на его официальной странице.'
+  official.hidden = false
+} else if (window.isSecureContext && crypto.subtle && 'DecompressionStream' in window) {
+  intro.replaceChildren('Введите пароль, чтобы открыть карту', document.createElement('br'), ' и выбрать участок.')
+  form.hidden = false
   busy()
 } else {
-  message.textContent = 'Откройте ссылку HTTPS в обновлённом браузере.'
-  submit.hidden = true
+  intro.textContent = 'Для запуска обновите браузер и откройте ссылку по HTTPS.'
 }

@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#101020">
   <meta name="robots" content="noindex,nofollow">
   <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'self' data: blob:">
   <title>Матрёшка РП · Редактор домов</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238256ee'/%3E%3Cpath d='M6 24V14L16 6l10 8v10h-7v-7h-6v7Z' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./gate.css">
@@ -31,8 +32,10 @@
     </figure>
     <section aria-labelledby="heading">
       <h1 id="heading">Редактор домов</h1>
-      <p>Введите пароль, чтобы открыть карту<br> и выбрать участок.</p>
-      <form method="post" autocomplete="off">
+      <p id="intro">Проверяем адрес редактора…</p>
+      <a class="submit" id="official" href="https://bkozardev.github.io/CustomHouseEditor/" target="_blank" rel="noopener noreferrer" hidden>Открыть на GitHub Pages</a>
+      <noscript>Для запуска включите JavaScript в браузере.</noscript>
+      <form method="post" autocomplete="off" hidden>
         <label for="password">Пароль</label>
         <div class="field">
           <svg class="lock" viewBox="0 0 24 24" aria-hidden="true">
@@ -51,7 +54,6 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
         </button>
         <div role="status" id="message" aria-live="polite"></div>
-        <noscript>Для запуска включите JavaScript в браузере.</noscript>
       </form>
     </section>
   </main>
