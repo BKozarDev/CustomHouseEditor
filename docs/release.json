@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "iterations": 1200000,
+  "salt": "uj49Ua9/ph4H+dDNJk3jfA==",
+  "iv": "mh2uYEXZllkXF23l",
+  "keyIv": "bsfDfFH811Eoj/3o",
+  "wrapped": "DLYXndRJdf5GaZIqO/nSdhfsCDzhtleOfPJWd8x/DU0lwsTUFWjD24XWageH08ed",
+  "size": 11359856,
+  "sha256": "a8b621a8e38e4370a2fa5440e569821ce371dee452b02e12bccc3feb0c8a4675"
+}
